@@ -65,6 +65,10 @@ python -m app.rps
 Run stocks dashboard:
 
 ```sh
+# option a: pass in the env var at runtime from the command line:
+ALPHAVANTAGE_API_KEY="____" python -m app.stocks
+
+# option b: after we have set up our env var in the ".env" file, run as is:
 python -m app.stocks
 ```
 
