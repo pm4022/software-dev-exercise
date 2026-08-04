@@ -7,7 +7,7 @@ import plotly.express as px
 
 load_dotenv() # loads environment variables from the ".env" file
 
-ALPHAVANTAGE_API_KEY = os.getenv("ALPHAVANTAGE_API_KEY")
+ALPHAVANTAGE_API_KEY = os.getenv("ALPHAVANTAGE_API_KEY","").strip()
 
 
 def format_usd(price):
